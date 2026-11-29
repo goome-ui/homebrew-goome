@@ -1,8 +1,8 @@
 class Goome < Formula
   desc "Single header C library for overlays, app windows and offscreen ui"
   homepage "https://github.com/goome-ui/c-goome"
-  url "https://github.com/goome-ui/c-goome/archive/refs/tags/v0.5.5.tar.gz"
-  sha256 "3bb4116beeeecf0fd18734cf35f2477623412cf88332a07e061fe847a53dbb9c"
+  url "https://github.com/goome-ui/c-goome/archive/refs/tags/v0.5.8.tar.gz"
+  sha256 "2a744d48fa65d37b519b385dad0c91f9e007230f2bf2eff81e9dcbaff8f59d91"
   license "GPL-3.0-only"
   head "https://github.com/goome-ui/c-goome.git", branch: "main"
 
